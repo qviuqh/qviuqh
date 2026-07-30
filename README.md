@@ -20,7 +20,7 @@ I'm an AI Engineer focused on building practical machine learning and generative
 
 * 🔭 Working on AI assistants, RAG systems and intelligent automation
 * 🧠 Interested in Generative AI, AI Agents, Computer Vision and Recommendation Systems
-* ☁️ Learning cloud technologies with a focus on AWS for AI and data workloads
+* ☁️ Working with cloud technologies with a focus on AWS for AI and data workloads
 * 🔬 Exploring the research and application of AI solutions
 * 🚀 Turning machine learning models into usable products and production-ready services
 
